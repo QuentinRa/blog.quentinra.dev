@@ -84,6 +84,7 @@ Assuming you have identified a username that may have been reused across multipl
 * [Sherlock](https://github.com/sherlock-project/sherlock) <small>(59.8k ⭐)</small> `[FREE]`
 * [Maigret](https://github.com/soxoj/maigret) <small>(10.2k ⭐)</small> `[FREE]`
 * [NameCheckup](https://namecheckup.com/) `[FREE]`
+* [UserSearch](https://usersearch.com/) `[FREEMIUM]`: Username, email and phone research with integrated premium data sources in one platform. Some username searches need no account; full access requires an account and premium data is paid. Corroborate matches before linking accounts to a person.
 * [WhatsMyName](https://github.com/WebBreacher/WhatsMyName) <small>(1.7k ⭐)</small> `[PAID]`
 
 #### GitHub Investigation — Find Targets 🧑🐟
